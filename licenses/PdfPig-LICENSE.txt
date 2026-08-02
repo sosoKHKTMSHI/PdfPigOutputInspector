@@ -1,0 +1,3 @@
+PdfPig is licensed under the Apache License 2.0.
+Upstream project: https://github.com/UglyToad/PdfPig
+The full upstream license is distributed with the NuGet package and should be retained in production distributions.

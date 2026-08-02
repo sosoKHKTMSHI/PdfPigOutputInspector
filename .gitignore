@@ -1,0 +1,19 @@
+# Resultados gerados pelo aplicativo
+*.zip
+outputs/
+output/
+results/
+logs/
+
+# Arquivos temporários do Windows e do editor
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+
+# Artefatos locais de desenvolvimento
+.vs/
+.vscode/
+bin/
+obj/
+
