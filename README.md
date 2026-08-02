@@ -25,4 +25,4 @@ O arquivo `SHA256SUMS.txt` contém os hashes SHA-256 dos arquivos da distribuiç
 
 ## Licença
 
-As licenças das dependências incluídas estão em `licenses/`. A licença do aplicativo deve ser definida pelo autor do projeto.
+As licenças das dependências incluídas estão em `licenses/`.
